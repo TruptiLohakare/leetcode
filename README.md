@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0037-sudoku-solver) |
+| [0141-linked-list-cycle](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0169-majority-element) |
 ## String
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0141-linked-list-cycle) |
 ## Sorting
 |  |
 | ------- |
@@ -73,4 +75,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
