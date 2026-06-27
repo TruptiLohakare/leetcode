@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0013-roman-to-integer) |
 | [0060-permutation-sequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0060-permutation-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0202-happy-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0383-ransom-note) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0202-happy-number) |
 ## Sorting
 |  |
 | ------- |
