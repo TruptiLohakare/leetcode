@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0739-daily-temperatures) |
 | [1920-build-array-from-permutation](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1929-concatenation-of-array) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Two Pointers
 |  |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0068-text-justification](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0068-text-justification) |
 | [1920-build-array-from-permutation](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1929-concatenation-of-array) |
 ## Greedy
 |  |
 | ------- |
