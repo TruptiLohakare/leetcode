@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1920-build-array-from-permutation](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1929-concatenation-of-array) |
+| [2498-frog-jump-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/2498-frog-jump-ii) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Two Pointers
 |  |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [2498-frog-jump-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/2498-frog-jump-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0135-candy) |
+| [2498-frog-jump-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/2498-frog-jump-ii) |
 ## Counting Sort
 |  |
 | ------- |
