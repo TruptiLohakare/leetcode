@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0739-daily-temperatures](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0845-longest-mountain-in-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0845-longest-mountain-in-array) |
 | [1049-last-stone-weight-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0392-is-subsequence) |
+| [0845-longest-mountain-in-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0845-longest-mountain-in-array) |
 ## Sorting
 |  |
 | ------- |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0845-longest-mountain-in-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0845-longest-mountain-in-array) |
 | [1049-last-stone-weight-ii](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1092-shortest-common-supersequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/1143-longest-common-subsequence) |
@@ -443,4 +446,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0509-fibonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/trupti-lohakare-2026/https-github.com-trupti-lohakare-2026-leetcode/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
